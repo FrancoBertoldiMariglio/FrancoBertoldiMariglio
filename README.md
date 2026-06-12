@@ -1,6 +1,6 @@
 # Hi, I'm Franco Bertoldi 👋
 
-**Data Scientist & Computer Science Engineer** — currently pursuing a **Master's in Artificial Intelligence** at UNIR on a **merit-based scholarship**, after graduating with the **highest GPA of my class** in CS Engineering (Universidad de Mendoza).
+**Computer Science Engineer** — currently pursuing a **Master's in Artificial Intelligence** at UNIR on a **merit-based scholarship**, after graduating with the **highest GPA of my class** in CS Engineering (Universidad de Mendoza).
 
 I build ML systems that ship to production: computer vision models for banking onboarding, data pipelines, and agentic AI workflows.
 
